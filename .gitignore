@@ -8,3 +8,35 @@ wheels/
 
 # Virtual environments
 .venv
+venv/
+env/
+
+# Environment variables and secrets
+.env
+secret.py
+*.env
+
+# Node modules
+node_modules/
+
+# Database files
+*.sqlite3
+chroma_db/
+data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Package locks (optional - some keep these)
+# uv.lock
+# package-lock.json
